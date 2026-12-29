@@ -1,0 +1,5 @@
+model,method,mean_predictive_entropy,expected_entropy,mean_epistemic_mi,mean_confidence,mean_probability_std
+Random Forest,tree ensemble (500 trees),0.6522678048789612,3.9863137138648395e-11,0.6522678048390982,0.7903934426229507,0.36451876213394757
+PyTorch MLP,Monte Carlo dropout (100 passes),0.47744987379471504,0.4550254508157519,0.022424422978963295,0.8643042778480249,0.056528262010806504
+TabTune OrionMSP (zero-shot),single probabilistic prediction (TabTune),0.5250527502844318,,,0.8423687676896277,
+TabTune OrionMSP (fine-tuned),single probabilistic prediction (TabTune),0.5210119871102415,,,0.8380621796939969,

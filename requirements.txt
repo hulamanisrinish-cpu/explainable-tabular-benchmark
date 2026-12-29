@@ -1,0 +1,18 @@
+# Core scientific stack
+numpy>=1.26,<3.0
+pandas>=2.2,<2.4
+scikit-learn>=1.6
+torch>=2.2
+matplotlib>=3.8
+
+# Explainability
+shap>=0.46
+
+# Tabular foundation models (OrionMSP / TabPFN via TabTune)
+tabtune>=0.2.5
+
+# Tests
+pytest>=8.0
+
+# Notebooks (01_eda.ipynb, 02_results.ipynb)
+jupyter>=1.0

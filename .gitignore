@@ -1,0 +1,33 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local third-party source checkouts (install TabTune via pip, not from source)
+TabTune-main/
+tabtune-main/
+TabTune/
+
+# Local scratch files (not part of the benchmark)
+.probe*.py
+.probe*.log
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Results are tracked on purpose: results/metrics.csv and results/plots/ are
+# the evidence behind the numbers in README.md.
